@@ -89,6 +89,7 @@ Products for requesting human proofreading, post-editing, or translation through
 Tools for finding linguistic errors, checking consistency, and reviewing translations in product context.
 
 - [lexiQA](https://lexiqa.net/) - Linguistic QA service with an API and CAT integrations. Check translated text as it is written against rules for spelling, terminology, formatting, and consistency with the source.
+- [Locale Preflight](https://github.com/Yunyao-cyber/locale-preflight) - Local-first JSON localization checker ([OSS](https://github.com/Yunyao-cyber/locale-preflight/blob/main/LICENSE)). Compare JSON locale files for missing keys, broken placeholders, and interface-length risks, or run the same checks in a GitHub Action.
 - [LocalyzerQA](https://lingoport.com/software-localization-tools/localyzerqa-lqa/) - Linguistic review tool for localized applications. Navigate the application, select text on screen, and submit a corrected translation with the interface context visible.
 - [QACAT](https://qacat.alconost.com) - Localization QA platform from Alconost combining rule-based checks, AI-assisted review, and human linguist validation. Import XLIFF, XLSX, JSON, or pull strings directly from Crowdin, then review flagged segments against screenshots of the live product interface.
 - [Verifika](https://e-verifika.com/) - QA application for bilingual translation files. Detect formatting, consistency, terminology, spelling, and number issues, then review and correct them in its editor.
