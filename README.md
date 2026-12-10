@@ -31,6 +31,7 @@ Products that generate translations from text or files, including cloud APIs and
 - [Azure Translator](https://azure.microsoft.com/en-us/products/ai-foundry/tools/translator) - Cloud text and document translation service. Use its APIs for translation and language detection, with custom models for domain-specific text.
 - [DeepL API](https://www.deepl.com/en/products/api) - API for text and document translation. Integrate translation into applications and control terminology with glossaries.
 - [Google Cloud Translation](https://cloud.google.com/translate) - Translation API with neural and translation LLM models. Choose models and apply glossaries through its Advanced edition.
+- [GuruTrans](https://gurutrans.app/) - Browser-based AI translation and text tools, with separate pages for language pairs such as English to Chinese and Japanese to English. Translate text online, rewrite modern English in a Shakespeare-inspired or ornate style, and encode or decode Morse, ASCII and binary.
 - [Lara Translation API](https://developers.laratranslate.com/docs/translation-api) - Translation API with SDKs and REST access on request. Supply translation memories, glossaries, and surrounding context to adapt the output without training a custom model.
 
 ## Subtitles, Dubbing, and Speech Translation
