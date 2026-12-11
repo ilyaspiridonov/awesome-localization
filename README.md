@@ -42,6 +42,7 @@ Tools for translating timed text and spoken content, from subtitle editing to ge
 - [Rask AI Video Translator](https://www.rask.ai/tools/video-translator) - Video translation and dubbing tool with editing for individual lines. Review the script, select cloned or preset voices, and export dubbed video or subtitles.
 - [Subtitle Edit](https://github.com/SubtitleEdit/subtitleedit) - Subtitle editor with video preview and timing controls ([OSS](https://github.com/SubtitleEdit/subtitleedit/blob/main/LICENSE)). Translate, synchronize, and check subtitles alongside video and audio.
 - [SubtitleNEXT](https://subtitlenext.com/product-line/individual/) - Timed-text software for audiovisual localization. Create multilingual captions, adjust timing, run error checks, and export professional subtitle formats.
+- [Whisper Web SRT Generator](https://whisperweb.art/tools/srt-generator) - Free browser-based AI subtitle generator supporting 100+ languages with SRT export and zero local installation.
 
 ## Website, CMS, and Commerce Localization
 
