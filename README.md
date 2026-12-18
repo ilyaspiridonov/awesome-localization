@@ -32,6 +32,7 @@ Products that generate translations from text or files, including cloud APIs and
 - [DeepL API](https://www.deepl.com/en/products/api) - API for text and document translation. Integrate translation into applications and control terminology with glossaries.
 - [Google Cloud Translation](https://cloud.google.com/translate) - Translation API with neural and translation LLM models. Choose models and apply glossaries through its Advanced edition.
 - [Lara Translation API](https://developers.laratranslate.com/docs/translation-api) - Translation API with SDKs and REST access on request. Supply translation memories, glossaries, and surrounding context to adapt the output without training a custom model.
+- [Translator Max](https://translatormax.com) - Web app for translating PDF, Markdown, and TXT documents while keeping headings, tables, and page layout. Upload a file and download the translated document in the same format.
 
 ## Subtitles, Dubbing, and Speech Translation
 
