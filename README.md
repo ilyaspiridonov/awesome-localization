@@ -67,6 +67,7 @@ Libraries and tools for extracting application messages, handling plurals, forma
 - [localize.dev](https://uselocalize.dev/) - CLI, GitHub Action, and MCP server that move hardcoded UI text into translation keys in React, Next.js, Vue, Flutter, Rails, Android, iOS, and other projects. Replace strings with calls to the project's i18n library and write the locale files; translating needs a localize.dev account, while the `check` command runs in CI without one.
 - [next-intl](https://next-intl.dev/) - Internationalization library for Next.js ([OSS](https://github.com/amannn/next-intl/blob/main/LICENSE)). Translate messages in server and client components and publish localized routes with translated pathnames.
 - [Paraglide JS](https://paraglidejs.com/) - Compiler-based internationalization library for JavaScript and TypeScript ([OSS](https://github.com/opral/paraglide-js/blob/main/LICENSE)). Compile messages into typed functions so bundlers can remove unused translations.
+- [Unity Text Extractor](https://unitytextextractor.tech/) - Windows desktop tool that scans a Unity project for player-visible text in scripts, prefabs, scenes, assets, existing localization tables, and external files. Export the strings to a CSV with keys, language columns, and source paths for translation, then import the result back through Unity Localization or I2 Localization.
 
 ## CAT Tools and Translation Editors
 
